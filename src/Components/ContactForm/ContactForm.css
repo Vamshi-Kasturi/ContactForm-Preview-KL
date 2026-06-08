@@ -1,0 +1,91 @@
+.main-div {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-div .form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid white;
+  border-radius: 20px;
+  padding: 20px;
+  width: 80%;
+  margin: 10px 0;
+}
+
+.main-div .form .title{
+font-size: 45px;
+color: aqua;
+margin: 0 0 20px 0;
+}
+
+.main-div .form form{
+    display: flex;
+    flex-direction: column;
+}
+
+.main-div .form form label{
+    font-size: 24px;
+    color: white;
+    font-weight: 600;
+    margin: 10px;
+}
+
+.main-div .form form input{
+    font-size: 18px;
+    color: white;
+    font-weight: 600;
+    margin: 10px;
+    border-radius: 20px;
+    border: 1px solid white;
+    padding: 10px;
+}
+
+.main-div .form form textarea{
+    font-size: 18px;
+    color: white;
+    font-weight: 600;
+    border-radius: 20px;
+    border: 1px solid white;
+    padding: 10px;
+    margin: 10px;
+}
+
+.main-div .form form div{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+
+}
+
+.main-div .form form .button{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+.main-div .form form button{
+    font-size: 18px;
+    font-weight: 600;
+    color: aqua;
+    width: 100px;
+    background: none;
+    padding: 10px;
+    border: 1px aqua solid;
+    border-radius: 15px;
+
+}
+
+.main-div .form form button:hover{
+    color: black;
+    background: aqua;
+    border: 1px aqua solid; 
+    transition: 0.3s ease-in-out; 
+  cursor: pointer;  
+}
+
